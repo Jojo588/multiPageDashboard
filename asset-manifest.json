@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/multiPageDashboard/static/css/main.57416412.css",
+    "main.js": "/multiPageDashboard/static/js/main.c0f6c39d.js",
+    "index.html": "/multiPageDashboard/index.html",
+    "main.57416412.css.map": "/multiPageDashboard/static/css/main.57416412.css.map",
+    "main.c0f6c39d.js.map": "/multiPageDashboard/static/js/main.c0f6c39d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.57416412.css",
+    "static/js/main.c0f6c39d.js"
+  ]
+}
